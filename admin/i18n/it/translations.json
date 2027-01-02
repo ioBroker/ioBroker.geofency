@@ -15,5 +15,5 @@
     "password": "Parola d'ordine",
     "port": "Porta",
     "ssl": "Usa SSL (https://)",
-    "user": "Utente"
+    "user": "Nome utente"
 }
